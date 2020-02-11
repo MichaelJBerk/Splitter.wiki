@@ -13,7 +13,7 @@
 	- Just click to install
 
 - Make document icon that's less transparent
-
+- Add option in settings to disable automatic updates
 
 ## Future releases
 ### 1.1
