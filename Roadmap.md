@@ -1,0 +1,38 @@
+## 1.0
+- Directly opening `.json` and `.lss` front the Finder
+- Importing / Exporting to more formats
+- Additional metadata
+	- Platform
+	- Version
+	- Runner’s Name
+- Save splitter appearance to .split file
+	- I.e. title bar hidden, etc.
+- Change document icon  
+
+## Future releases
+### 1.1
+- Increased customization (background, text color, etc)
+	- Options for transparent background/chroma key for streaming?
+- Default window size
+	- Small (current, requires scrolling for Best Split), or Large (fits “best split” column without scrolling)
+- splitterHotkeys bundle
+	- Easier way to share hotkeys for Splitter
+	- Contains the .json files for hotkeys
+	- Just click to install
+
+### Probably sometime soon
+- Customize “difference” column
+	- Difference between current and best
+	- Difference between current and previous segment (or whatever else you want)
+
+## Other Potential ideas 
+The following are some ideas that I have, that may or may not be implemented at some point. Please don’t get too attached to them, as there’s no guarantee that they’ll be added.
+- Distribute total time into segments
+- Segment Goals
+- World Record
+- Splits.io compatibility
+- Split History
+- Menu Bar app
+- Notification Center widget
+- Import hotkeys from LiveSplit
+- AppleScript/Automator support?
