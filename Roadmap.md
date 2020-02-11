@@ -1,5 +1,5 @@
 ### 1.0
-- Directly opening `.json` and `.lss` front the Finder
+- Directly opening all supported formats from the Finder (without having to use the "import" menu)
 - Importing / Exporting to more formats
 - Additional metadata
 	- Platform
@@ -7,7 +7,7 @@
 	- Runner’s Name
 - Save splitter appearance to .split file
 	- I.e. title bar hidden, etc.
-- Change document icon  
+- Make document icon that's less transparent
 
 ## Future releases
 ### 1.1
