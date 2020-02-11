@@ -5,9 +5,15 @@
 	- Platform
 	- Version
 	- Runner’s Name
-- Save splitter appearance to .split file
+- Save splitter appearance in .split file
 	- I.e. title bar hidden, etc.
+- splitterHotkeys bundle
+	- Easier way to share hotkeys for Splitter
+	- Contains the .json files for hotkeys
+	- Just click to install
+
 - Make document icon that's less transparent
+
 
 ## Future releases
 ### 1.1
@@ -15,11 +21,6 @@
 	- Options for transparent background/chroma key for streaming?
 - Default window size
 	- Small (current, requires scrolling for Best Split), or Large (fits “best split” column without scrolling)
-- splitterHotkeys bundle
-	- Easier way to share hotkeys for Splitter
-	- Contains the .json files for hotkeys
-	- Just click to install
-
 ### Probably sometime soon
 - Customize “difference” column
 	- Difference between current and best
