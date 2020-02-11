@@ -1,4 +1,4 @@
-## 1.0
+### 1.0
 - Directly opening `.json` and `.lss` front the Finder
 - Importing / Exporting to more formats
 - Additional metadata
