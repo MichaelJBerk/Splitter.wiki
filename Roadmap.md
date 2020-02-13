@@ -5,8 +5,9 @@
 	- Platform
 	- Version
 	- Runner’s Name
-- Save splitter appearance in .split file
-	- I.e. title bar hidden, etc.
+- ~Save splitter appearance in .split file~
+	- ~I.e. title bar hidden, etc.~
+	- Save column widths with appearance
 - splitterHotkeys bundle
 	- Easier way to share hotkeys for Splitter
 	- Contains the .json files for hotkeys
