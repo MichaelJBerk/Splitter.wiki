@@ -1,12 +1,16 @@
+# Roadmap
 ### 1.0
-- Importing / Exporting to more formats
+- Save Directly to .lss
+- Import from more formats
 	- Llanfair
-		- Time Split Tracker
+	- Time Split Tracker
 - Directly open all supported formats from the Finder (without having to use the "import" menu)
 	- ~lss~
 	- splits.io
 	- Llanfair
 	- Time Split Tracker
+- Get best splits working
+- Placeholders for empty text fields
 - Additional metadata
 	- Platform
 	- Version
@@ -17,6 +21,7 @@
 	- Save column widths with appearance
 - Add option in settings to disable automatic updates
 - Make document icon that's less transparent?
+- Make sure everything looks right in Light Mode
 
 
 ## Future releases
