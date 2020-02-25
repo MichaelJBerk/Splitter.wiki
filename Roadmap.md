@@ -45,8 +45,8 @@ The following are some ideas that I have, that may or may not be implemented at 
 - Segment Goals
 - World Record
 - Splits.io compatibility
-- Split History
 - Menu Bar app
-- Notification Center widget
-- Import hotkeys from LiveSplit
+- Notification Center
 - AppleScript/Automator support?
+- Graph
+- Custom columns - can be used as divider,etc. 
