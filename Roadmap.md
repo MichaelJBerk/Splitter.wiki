@@ -1,5 +1,6 @@
 # Roadmap
 ### 1.0
+- Change best splits/diff/current splits
 - Save Directly to .lss
 - Import from more formats
 	- Llanfair
@@ -9,7 +10,6 @@
 	- splits.io
 	- Llanfair
 	- Time Split Tracker
-- Get best splits working
 - Placeholders for empty text fields
 - Additional metadata
 	- Platform
