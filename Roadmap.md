@@ -1,6 +1,7 @@
 # Roadmap
 ### 1.0
 - Change best splits/diff/current splits
+	- Option to Customize diff to PB or previous segment
 - Save Directly to .lss
 - Import from more formats
 	- Llanfair
@@ -20,24 +21,15 @@
 	- ~I.e. title bar hidden, etc.~
 	- Save column widths with appearance
 - Add option in settings to disable automatic updates
-- Make document icon that's less transparent?
+- ~Make document icon that's less transparent?~
 - Make sure everything looks right in Light Mode
-
+- Save window size to .split
+- Save column size to .split
 
 ## Future releases
 ### 1.1
 - Increased customization (background, text color, etc)
 	- Options for transparent background/chroma key for streaming?
-- Default window size
-	- Small (current, requires scrolling for Best Split), or Large (fits “best split” column without scrolling)
-### Probably sometime soon
-- Customize “difference” column
-	- Difference between current and best
-	- Difference between current and previous segment (or whatever else you want)
-- splitterHotkeys bundle
-	- Easier way to share hotkeys for Splitter
-	- Contains the .json files for hotkeys
-	- Just click to install
 
 ## Other Potential ideas
 The following are some ideas that I have, that may or may not be implemented at some point. Please don’t get too attached to them, as there’s no guarantee that they’ll be added.
