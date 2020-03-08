@@ -1,8 +1,18 @@
 # Roadmap
 ### 1.0
-- Change best splits/diff/current splits
-	- Option to Customize diff to PB or previous segment
-- Save Directly to .lss
+- ~Make document icon that's less transparent?~
+- ~Save splitter appearance in .split file~
+	- ~I.e. title bar hidden, etc.~
+- ~Change best splits/diff/current splits~
+	- Option to Customize diff to PB or previous segment~
+- ~Additional metadata~
+	- ~Platform~
+	- ~Version~
+	- ~Splitter version~
+- ~Save window size to .split~
+- ~Save column size to .split~
+- Make attempts counter functional
+- Save to .lss
 - Import from more formats
 	- Llanfair
 	- Time Split Tracker
@@ -11,20 +21,6 @@
 	- splits.io
 	- Llanfair
 	- Time Split Tracker
-- Placeholders for empty text fields
-- Additional metadata
-	- Platform
-	- Version
-	- Runner’s Name
-	- Splitter version?
-- ~Save splitter appearance in .split file~
-	- ~I.e. title bar hidden, etc.~
-	- Save column widths with appearance
-- Add option in settings to disable automatic updates
-- ~Make document icon that's less transparent?~
-- Make sure everything looks right in Light Mode
-- Save window size to .split
-- Save column size to .split
 
 ## Future releases
 ### 1.1
