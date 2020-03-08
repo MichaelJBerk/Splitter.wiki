@@ -4,7 +4,7 @@
 - ~Save splitter appearance in .split file~
 	- ~I.e. title bar hidden, etc.~
 - ~Change best splits/diff/current splits~
-	- Option to Customize diff to PB or previous segment~
+	- ~Option to Customize diff to PB or previous segment~
 - ~Additional metadata~
 	- ~Platform~
 	- ~Version~
