@@ -11,11 +11,8 @@
 	- ~Splitter version~
 - ~Save window size to .split~
 - ~Save column size to .split~
-- Make attempts counter functional
-- Save to .lss
-- Import from more formats
-	- Llanfair
-	- Time Split Tracker
+- ~Make attempts counter functional~
+- ~Save to .lss~
 - Directly open all supported formats from the Finder (without having to use the "import" menu)
 	- ~lss~
 	- splits.io
