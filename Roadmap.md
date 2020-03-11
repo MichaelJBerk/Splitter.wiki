@@ -15,7 +15,7 @@
 - ~Save to .lss~
 - Directly open all supported formats from the Finder (without having to use the "import" menu)
 	- ~lss~
-	- splits.io
+	- ~splits.io~
 	- Llanfair
 	- Time Split Tracker
 
