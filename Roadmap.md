@@ -29,9 +29,10 @@ The following are some ideas that I have, that may or may not be implemented at 
 - Distribute total time into segments
 - Segment Goals
 - World Record
-- Splits.io compatibility
+- Splits.io API compatibility
 - Menu Bar app
 - Notification Center
 - AppleScript/Automator support?
 - Graph
 - Custom columns - can be used as divider,etc. 
+- AutoSplitter via LiveSplitCore?
