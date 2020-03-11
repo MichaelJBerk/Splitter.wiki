@@ -23,6 +23,7 @@
 ### 1.1
 - Increased customization (background, text color, etc)
 	- Options for transparent background/chroma key for streaming?
+- Goal time
 
 ## Other Potential ideas
 The following are some ideas that I have, that may or may not be implemented at some point. Please don’t get too attached to them, as there’s no guarantee that they’ll be added.
