@@ -13,6 +13,7 @@
 - ~Save column size to .split~
 - ~Make attempts counter functional~
 - ~Save to .lss~
+- Remove "legacy" features from older builds
 - Directly open all supported formats from the Finder (without having to use the "import" menu)
 	- ~lss~
 	- ~splits.io~
