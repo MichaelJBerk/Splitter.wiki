@@ -1,15 +1,19 @@
-# Splitter 1.0 (45)
+# Splitter 1.0 (46)
 
-** I've heard reports that there's issues with runs over an hour. If you can, please send me video footage via Slack, (and/or the .split file for the current  run) to investigate this**
+** I've heard reports that there's issues with runs over an hour. If you can, please send me video footage via Slack, (and/or the .split file for the current run) to investigate this**
  
 ## What's new?
-- It's now possible to open Splits.io files directly from the "open" menu/Finder, without the need to "import" them first.
-- Similarly, you can now save to a Splits.io file directly from the "save"/"save as" menu
+- Removed the old "hide best splits" setting item from the Menu Bar and Default Preferences panel, since it has been replaced by the column options popover. 
+- Added an "appearance" tab to the "run settings" panel, which contains the existing appearance settings (hide UI, hide titlebar, keep window on top) in a more discoverable place.
+- Added hotkeys for the Settings/Get Info and Column Options popovers 
+- Column Options and Settings buttons are now hidden when the rest of the buttons are set to be hidden
+    - They can still be accessed by right-clicking, the menu bar, or hotkeys
+- Comparison is now saved with a .split file 
+    - (technically, it was saved before, it just wasn't loaded)
+- Comparing to PB no longer displays nothing in the "diff" column past the first split
  
 ## Known Issues
-- I need to remove the old "import/export" menu items, since there's no reason for them
-- There’s still some redundancy with the old “hide best splits” behavior and the new Column Options window. Suffice to say, I’m going to get rid of them soon
-- New Settings and Column Options windows aren’t hidden when hiding UI 
+- Load/Save Lllanfair and Time Split Tracker not yet implemented 
 
 You can find the roadmap here:
 [https://github.com/MichaelJBerk/Splitter/wiki/Roadmap/](https://github.com/MichaelJBerk/Splitter/wiki/Roadmap/)
