@@ -6,4 +6,4 @@ Welcome to the Splitter wiki!
 
 [Sample .split file](https://raw.githubusercontent.com/MichaelJBerk/Splitter/master/Odyssey.split.zip)
 
-[(Outdated) .split file documentation](https://github.com/MichaelJBerk/Splitter/wiki/.Split-Format)
+[.split file documentation](https://github.com/MichaelJBerk/Splitter/wiki/.Split-Format)
