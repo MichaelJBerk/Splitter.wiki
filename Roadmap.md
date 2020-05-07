@@ -1,5 +1,5 @@
 # Roadmap
-### 2.0 - Theming Update
+### 2.0
 
 - Custom Colors
     - Background
