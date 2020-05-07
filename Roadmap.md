@@ -2,11 +2,12 @@
 ### 2.0
 
 - Custom Colors
-    - Background
-    - Split Table
-    - Text Color
-    - Selection
-    - Save colors to .split file
+	- Background
+	- Split Table
+	- Text Color
+	- Selection
+	- Save colors to .split file
+	- "Chroma Key" preset
 - Updated “Reset Split” hotkey behavior
 - Updated “Reset all” pulldown behavior 
 
