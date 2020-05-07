@@ -1,4 +1,15 @@
 # Roadmap
+### 2.0 - Theming Update
+
+- Custom Colors
+    - Background
+    - Split Table
+    - Text Color
+    - Selection
+    - Save colors to .split file
+- Updated “Reset Split” hotkey behavior
+- Updated “Reset all” pulldown behavior 
+
 ### 1.0
 - ~Make document icon that's less transparent?~
 - ~Save splitter appearance in .split file~
@@ -16,13 +27,11 @@
 - ~Remove "legacy" features from older builds~
 
 ## Future releases
-### 1.1
 - Subsplit support
 - Increased customization (background, text color, etc)
 	- Options for transparent background/chroma key for streaming?
 - Goal time
 - Hide diff time until `x` seconds before losing PB
-- Time Split Tracker support
 
 ## Other Potential ideas
 The following are some ideas that I have, that may or may not be implemented at some point. Please don’t get too attached to them, as there’s no guarantee that they’ll be added.
