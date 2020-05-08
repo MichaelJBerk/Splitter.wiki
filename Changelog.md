@@ -1,4 +1,4 @@
-# Splitter 2.0 (101)
+# Splitter 2.0 (101) (Beta)
 - Customizable colors have been added:
     - Background color
     - Table Background color
