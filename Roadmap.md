@@ -28,6 +28,7 @@
 - ~Remove "legacy" features from older builds~
 
 ## Future releases
+- Resize Text
 - Subsplit support
 - Increased customization (background, text color, etc)
 	- Options for transparent background/chroma key for streaming?
