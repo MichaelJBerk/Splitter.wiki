@@ -8,8 +8,8 @@
 	- Selection
 	- Save colors to .split file
 	- "Chroma Key" preset
-- Updated “Reset Split” hotkey behavior
-- Updated “Reset all” pulldown behavior
+
+
 ## Future releases
 - Resize Text
 - Subsplit support
