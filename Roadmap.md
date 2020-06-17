@@ -9,24 +9,7 @@
 	- Save colors to .split file
 	- "Chroma Key" preset
 - Updated “Reset Split” hotkey behavior
-- Updated “Reset all” pulldown behavior 
-
-### 1.0
-- ~Make document icon that's less transparent?~
-- ~Save splitter appearance in .split file~
-	- ~I.e. title bar hidden, etc.~
-- ~Change best splits/diff/current splits~
-	- ~Option to Customize diff to PB or previous segment~
-- ~Additional metadata~
-	- ~Platform~
-	- ~Version~
-	- ~Splitter version~
-- ~Save window size to .split~
-- ~Save column size to .split~
-- ~Make attempts counter functional~
-- ~Save to .lss~
-- ~Remove "legacy" features from older builds~
-
+- Updated “Reset all” pulldown behavior
 ## Future releases
 - Resize Text
 - Subsplit support
