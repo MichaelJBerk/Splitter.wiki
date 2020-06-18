@@ -1,20 +1,21 @@
 # Roadmap
 ### 2.0
 
-- Custom Colors
-	- Background
-	- Split Table
-	- Text Color
-	- Selection
-	- Save colors to .split file
-	- "Chroma Key" preset
-
+- ~Custom Colors~
+	- ~Background~
+	- ~Split Table~
+	- ~Text Color~
+	- ~Selection~
+	- ~Save colors to .split file~
+	
+### 2.1
+- Create color presets
+- "Chroma Key" preset
 
 ## Future releases
 - Resize Text
 - Subsplit support
-- Increased customization (background, text color, etc)
-	- Options for transparent background/chroma key for streaming?
+- Increased customization (layout, sizes, elements, etc.)
 - Goal time
 - Hide diff time until `x` seconds before losing PB
 
