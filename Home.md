@@ -1,5 +1,7 @@
 Welcome to the Splitter wiki!
 
+[FAQ](https://github.com/MichaelJBerk/Splitter/wiki/FAQ)
+
 [Feature Roadmap](https://github.com/MichaelJBerk/Splitter/wiki/Roadmap)
 
 [Changelog](https://github.com/MichaelJBerk/Splitter/wiki/Changelog)
