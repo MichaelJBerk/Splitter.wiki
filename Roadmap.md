@@ -1,18 +1,15 @@
 # Roadmap
-### 2.0
-
-- ~Custom Colors~
-	- ~Background~
-	- ~Split Table~
-	- ~Text Color~
-	- ~Selection~
-	- ~Save colors to .split file~
-	
-### 2.1
-- Create color presets
-- "Chroma Key" preset
+### 3.0
+- Full integration with Splits.io
+	- Search and import new runs from Splits.io
+	- Login
+		- Upload
+		- Race
+	- Support for remote images
 
 ## Future releases
+- Create color presets
+	- "Chroma Key" preset
 - Resize Text
 - Subsplit support
 - Increased customization (layout, sizes, elements, etc.)
@@ -25,7 +22,6 @@ The following are some ideas that I have, that may or may not be implemented at 
 - Distribute total time into segments
 - Segment Goals
 - World Record
-- Splits.io API compatibility
 - Menu Bar app
 - Notification Center
 - AppleScript/Automator support
