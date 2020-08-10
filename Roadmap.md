@@ -8,6 +8,9 @@
 	- Support for remote images
 
 ## Future releases
+- Support for macOS Big Sur
+- Compile for Apple Silicon
+	- Will require LiveSplitCore to be compiled for Apple Silicon as well.
 - Create color presets
 	- "Chroma Key" preset
 - Resize Text
