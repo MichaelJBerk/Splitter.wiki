@@ -27,10 +27,11 @@ No
 
 ## Why doesn't Splitter feature an Autosplitter?
 There's a few reasons for this:
-- MacOS' security limitations. Many Autosplitters work by hooking directly into the game itself. As a sandboxed app, it require Splitter to jump through some hoops to do such a thing, (and that's assuming the game isn't _also_ sandboxed)
-- Autosplitters are designed to be used with LiveSplit, and support for them is not included in LiveSplit-Core. Supporting existing Autosplitters would require Splitter to interact with them in the _exact_ same way that LiveSplit does, adapting to any changes LiveSplit makes to their implementation. It's not something impossible, but it's much, much easier said than done.
-    - An alternative would be if Splitter had its own system for Autosplitters, with nothing to do with Livesplit. However, this would require any Autosplitter to be written from the ground up for Splitter in order to be compatible, and I can't imagine there's a lot of people willing to do that.
-- Ultimately, there are other things that I've deemed more important for Splitter to have (like increased layout customization, subsplit support, among other things) before adding Autosplitter support is at the top of my priorities. 
+- Due to MacOS' security limitations, Autosplitters would have to work by reading the raw video data output by the game, rather than hooking into the game itself - think [VideoAutoSplit](https://github.com/ROMaster2/LiveSplit.VideoAutoSplit) 
+-  As a sandboxed app, it require Splitter to jump through some hoops to do such a thing, (even if Splitter wasn't sandboxed, many games are sandbox anyway). 
+- This would require porting [VideoAutoSplit](https://github.com/ROMaster2/LiveSplit.VideoAutoSplit) to macOS. Given that it relies heavily on certain Windows APIs (namely DirectShow), it's much easier said than done.
+    - The alternative would be to build a VAS parser from scratch, which again, is easier said than done.
+- Ultimately, there are other things that I've deemed more important for Splitter to have (like increased layout customization, subsplit support, among other things) before adding Autosplitter support is at the top of my priorities. Though by all means, if you've put the time and effort into implementing it, open a PR and we'll talk.
 
 
 # Techie Questions
