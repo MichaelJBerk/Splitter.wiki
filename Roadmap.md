@@ -10,12 +10,12 @@
 ## Future releases
 - Support for macOS Big Sur
 - Compile for Apple Silicon
-	- Will require LiveSplitCore to be compiled for Apple Silicon as well.
+	- Will require LiveSplitCore to be compiled for Apple Silicon first
 - Create color presets
 	- "Chroma Key" preset
-- Resize Text
 - Subsplit support
 - Increased customization (layout, sizes, elements, etc.)
+	- Resize Text
 - Goal time
 - Hide diff time until `x` seconds before losing PB
 
@@ -26,7 +26,7 @@ The following are some ideas that I have, that may or may not be implemented at 
 - Segment Goals
 - World Record
 - Menu Bar app
-- Notification Center
+- Widget
 - AppleScript/Automator support
 - Graph
 - Custom columns - can be used as divider,etc. 
