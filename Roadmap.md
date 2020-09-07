@@ -1,11 +1,10 @@
 # Roadmap
 ### 3.0
-- Full integration with Splits.io
-	~- Search and import new runs from Splits.io~
-	~- Login~
-		~- Upload~
-		- Race
-	~-Touch Bar support~
+- [x] Search and import new runs from Splits.io
+- [ ] Login
+	- [x] Upload
+	- [ ] Race
+- [x] Touch Bar support
 
 ## Future releases
 - Support for macOS Big Sur
