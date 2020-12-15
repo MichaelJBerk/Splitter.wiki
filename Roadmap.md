@@ -1,13 +1,8 @@
 # Roadmap
-### 3.0
-- [x] Search and import new runs from Splits.io
-- [ ] Login
-	- [x] Upload
-	- [ ] Race
-- [x] Touch Bar support
+### [4.0](https://github.com/MichaelJBerk/Splitter/milestone/3)
+
 
 ## Future releases
-- Support for macOS Big Sur
 - Compile for Apple Silicon
 	- Will require LiveSplitCore to be compiled for Apple Silicon first
 - Create color presets
