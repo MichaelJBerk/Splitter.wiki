@@ -34,7 +34,7 @@ There's a few reasons for this:
 - Ultimately, there are other things that I've deemed more important for Splitter to have (like increased layout customization, subsplit support, among other things) before adding Autosplitter support is at the top of my priorities. Though by all means, if you've put the time and effort into implementing it, open a PR and we'll talk.
 
 
-# Techie Questions
+# Other
 ## Why is Splitter in the Mac App Store? Why not just release it on your website or GitHub?
 When I first started working on Splitter, I  considered distributing it myself so I could have some extra freedom. However, as I continued working on it, I realized that Splitter doesn't really do anything that isn't allowed in the Mac App Store anyway, and have no plans to make money directly from it, so there really wasn't a reason not to use the App Store. It makes it easier for people to find, and gets updated alongside other App Store apps you have installed, and generally makes life easier for me (as a developer) and you (as a user).
 
