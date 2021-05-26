@@ -3,8 +3,6 @@
 
 
 ## Future releases
-- Compile for Apple Silicon
-	- Will require LiveSplitCore to be compiled for Apple Silicon first
 - Create color presets
 	- "Chroma Key" preset
 - Subsplit support
