@@ -1,7 +1,7 @@
 ## Hotkeys aren't working/Hotkeys only work when I'm using the app. How do I fix this?
 First, make sure that you didn't accidentally turn it off - go to the Hotkey preferences (see "How do I set hotkeys"), and make sure that "Enable Global Hotkeys" is checked. You'll need to fully quit Splitter and reopen it for this setting to take effect.
 
-Note that using the function key in a hotkey is not supported at this time.
+Note that using the function key in a hotkey is not supported due to macOS limitations.
 
 ## How do I set hotkeys?
 In the menubar, click Splitter -> Preferences (or press ⌘->comma). In  the Preferences window that opens, click "Hotkeys". You'll see a list of the hotkeys you can set, so just click "record hotkey" next to the one you want to set, and press whatever hotkey/key-combonation you like to set it.
@@ -10,7 +10,7 @@ If that doesn't solve the issue, you may have to make a short trip to System Pre
 
 
 ## How accurate is Splitter's timer?
-Splitter uses LiveSplit-core to handle the mechanics of keeping track of time. As a result, Splitter is as accurate as LiveSplit when it comes to timing your run.
+Splitter uses LiveSplitCore to handle the mechanics of keeping track of time. As a result, Splitter is as accurate as LiveSplit when it comes to timing your run.
 
 ## I got an idea for a feature. How do I suggest it?
 Bring it up in the #feature-requests channel in the [Discord Server](https://discord.gg/S6zCHYq)
