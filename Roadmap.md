@@ -1,15 +1,13 @@
 # Roadmap
-### [4.0](https://github.com/MichaelJBerk/Splitter/milestone/3)
+### [5.0](https://github.com/MichaelJBerk/Splitter/milestone/5)
 
 
 ## Future releases
-- Create color presets
-	- "Chroma Key" preset
-- Subsplit support
-- Increased customization (layout, sizes, elements, etc.)
-	- Resize Text
+- Subsplit support (requires LiveSplitCore to support them)
+- Resize Text
 - Goal time
 - Hide diff time until `x` seconds before losing PB
+
 
 ## Other Potential ideas
 The following are some ideas that I have, that may or may not be implemented at some point. Please don’t get too attached to them, as there’s no guarantee that they’ll be added.
