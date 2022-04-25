@@ -5,7 +5,7 @@ If you don't want the buttons or title bar to appear when you're streaming, clic
 
 <img src="Screen Shot 2020-12-31 at 7.13.23 PM.png" alt="Standard Appearance" style="zoom:25%;" /><img src="Screen Shot 2020-12-31 at 7.13.30 PM.png" alt="Buttons Off" style="zoom:25%;" />
 
-<img src="/Volumes/SharedStuff/Splitter.wiki/Streaming/Screen Shot 2020-12-31 at 7.13.36 PM.png" alt="Buttons and Title Bar off" style="zoom:25%;" />
+<img src="Screen Shot 2020-12-31 at 7.13.36 PM.png" alt="Buttons and Title Bar off" style="zoom:25%;" />
 
 
 
