@@ -8,6 +8,8 @@ In the menubar, click Splitter -> Preferences (or press ⌘->comma). In  the Pre
 
 If that doesn't solve the issue, you may have to make a short trip to System Preferences. [See this page for more details](https://mberk.com/splitter/notAnotherTripToSystemPreferences.html)
 
+## How can I show Splitter while playing a full screen game?
+Check out Splitter's [Overlay Mode](Overlay-Mode.md) - it's designed just for this purpose!
 
 ## How accurate is Splitter's timer?
 Splitter uses LiveSplitCore to handle the mechanics of keeping track of time. As a result, Splitter is as accurate as LiveSplit when it comes to timing your run.
@@ -18,12 +20,8 @@ Bring it up in the #feature-requests channel in the [Discord Server](https://dis
 ## There's a bug in Splitter. How do I report it?
 Bring it up in the #issues channel in the [Discord Server](https://discord.gg/S6zCHYq), or file an issue on GitHub
 
-## How do I customize hotkeys?
-Hotkey settings are in the Preferences menu. In the menubar, go to "Splitter" -> "Preferences", then click "Hotkeys" 
-
-
 ## Does Splitter automatically split a run?
-No
+Splitter does not include auto-splitting functionality at this time. If you want to, you can use Splitter's Shortcuts actions, together with the Shortcuts CLI to automate opening and splitting a run. Additional ideas for automation support is actively being considered - if you've got a use case, please let me know! 
 
 ## Why doesn't Splitter feature an Autosplitter?
 There's a few reasons for this:
