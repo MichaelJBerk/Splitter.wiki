@@ -10,7 +10,7 @@ NOTE: The **Icon** and **Title** columns can't have their names changes, can't b
 When you expand a column's options, you'll see something like this:
 
 
-<img src=ColumnSettings.png width=100>
+<img src=ColumnSettings.png width=300>
 
 
 Let's run down each option:
