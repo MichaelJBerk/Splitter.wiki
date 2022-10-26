@@ -1,5 +1,5 @@
 # Comparisons
-**NOTE**: This page only applies to Splitter 5.0 Beta
+**NOTE**: This page only applies to Splitter ≥ 5.0
 
 A **Comparison** is a value that the current time of a run is being compared to. For example, if you have a column that compares the current time to your Personal Best time, we say that the comparison is **Personal Best**.
 
