@@ -8,7 +8,7 @@ To set the title of a column, click on its name. Click the button next to each c
 NOTE: The **Icon** and **Title** columns can't have their names changes, can't be deleted,  can't be reordered, and do not have the same options as the other columns.  Additionally, you can't put other columns before or after them. 
 
 When you expand a column's options, you'll see something like this:
-![image](/Users/michaelberk/Library/Containers/co.noteplan.NotePlan-setapp/Data/Library/Application Support/co.noteplan.NotePlan-setapp/Notes/Splitter/Splitter Column Settings_attachments/CleanShot 2022-03-29 at 19.58.22@2x.png)
+![image](ColumnSettings.png)
 Let's run down each option:
 - **Start With**: The value for the column before the Update Trigger has occurred.
 - **Update With**: The value for the column once the Update Trigger has occurred.
