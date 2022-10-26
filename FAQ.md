@@ -11,6 +11,12 @@ If that doesn't solve the issue, you may have to make a short trip to System Pre
 ## How can I show Splitter while playing a full screen game?
 Check out Splitter's [Overlay Mode](Overlay-Mode.md) - it's designed just for this purpose!
 
+## How can I use Splitter with OBS?
+To use Splitter with OBS, it's recommended to use it as a Window Capture source. Add a new Window Capture, and set the window to that of the Splitter window that you'd like to capture. 
+
+If you don't want the buttons or title bar to appear when you're streaming, open the Layout Editor, click "Window", and turn "Hide Title Bar" on. If you save your run as a .split file after doing this, the settings will be kept whenever you open the run. 
+
+
 ## How accurate is Splitter's timer?
 Splitter uses LiveSplitCore to handle the mechanics of keeping track of time. As a result, Splitter is as accurate as LiveSplit when it comes to timing your run.
 
