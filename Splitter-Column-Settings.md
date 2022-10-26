@@ -32,4 +32,4 @@ Let's run down each option:
 	- **Contextual** - The column's value changes when the segment's time is longer than the comparison comparison time
 	- **On Ending Segment** - The column will have the Start With value until the segment has been finished, at which point it will change to the Update With value 
 - **Comparison**: If the Start/Update value is set to something that compares the current time to something (such as "Comparison Time", or "Delta"), then this is what it will be compared to. 
-	- See the Comparisons page for more information about each comparison
+	- [See the Comparisons page for more information about each comparison](https://github.com/MichaelJBerk/Splitter/wiki/Comparisons)
