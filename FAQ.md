@@ -1,12 +1,15 @@
 ## Hotkeys aren't working/Hotkeys only work when I'm using the app. How do I fix this?
-First, make sure that you didn't accidentally turn it off - go to the Hotkey preferences (see "How do I set hotkeys"), and make sure that "Enable Global Hotkeys" is checked. You'll need to fully quit Splitter and reopen it for this setting to take effect.
+[See the page on Global Hotkeys](https://github.com/MichaelJBerk/Splitter/wiki/Splitter,-Global-Hotkeys,-Privacy,-and-You)
 
 Note that using the function key in a hotkey is not supported due to macOS limitations.
 
 ## How do I set hotkeys?
-In the menubar, click Splitter -> Preferences (or press ⌘->comma). In  the Preferences window that opens, click "Hotkeys". You'll see a list of the hotkeys you can set, so just click "record hotkey" next to the one you want to set, and press whatever hotkey/key-combonation you like to set it.
+In the menubar, click Splitter -> Settings/Preferences (or press ⌘->comma). In  the window that opens, click "Hotkeys". You'll see a list of the hotkeys you can set, so just click "record hotkey" next to the one you want to set, and press whatever hotkey/key-combonation you like to set it.
 
-If that doesn't solve the issue, you may have to make a short trip to System Preferences. [See this page for more details](https://github.com/MichaelJBerk/Splitter/wiki/Splitter,-Global-Hotkeys,-Privacy,-and-You)
+If that doesn't solve the issue, [see this page for more details](https://github.com/MichaelJBerk/Splitter/wiki/Splitter,-Global-Hotkeys,-Privacy,-and-You)
+
+## How can I set an offset for a run?
+Splitter supports adding positive and negative offsets for a run. Just open the Run Info menu (that's the button with the eye on it), and enter your offset in the "Offset (Seconds)" field. For a negative offset, just include a minus symbol before the time (i.e. `-3.00`).
 
 ## How can I show Splitter while playing a full screen game?
 Check out Splitter's [Overlay Mode](https://github.com/MichaelJBerk/Splitter/wiki/Overlay-Mode) - it's designed just for this purpose!
