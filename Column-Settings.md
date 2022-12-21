@@ -1,4 +1,3 @@
-# Splitter Column Settings
 **NOTE**: This page only applies to Splitter ≥ 5.0
 
 The Column Settings window gives you control over the contents of each column in the Splits component. 
