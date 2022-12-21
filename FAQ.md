@@ -6,10 +6,10 @@ Note that using the function key in a hotkey is not supported due to macOS limit
 ## How do I set hotkeys?
 In the menubar, click Splitter -> Preferences (or press ⌘->comma). In  the Preferences window that opens, click "Hotkeys". You'll see a list of the hotkeys you can set, so just click "record hotkey" next to the one you want to set, and press whatever hotkey/key-combonation you like to set it.
 
-If that doesn't solve the issue, you may have to make a short trip to System Preferences. [See this page for more details](https://mberk.com/splitter/notAnotherTripToSystemPreferences.html)
+If that doesn't solve the issue, you may have to make a short trip to System Preferences. [See this page for more details](https://github.com/MichaelJBerk/Splitter/wiki/Splitter,-Global-Hotkeys,-Privacy,-and-You)
 
 ## How can I show Splitter while playing a full screen game?
-Check out Splitter's [Overlay Mode](Overlay-Mode.md) - it's designed just for this purpose!
+Check out Splitter's [Overlay Mode](https://github.com/MichaelJBerk/Splitter/wiki/Overlay-Mode) - it's designed just for this purpose!
 
 ## How can I use Splitter with OBS?
 To use Splitter with OBS, it's recommended to use it as a Window Capture source. Add a new Window Capture, and set the window to that of the Splitter window that you'd like to capture. 
